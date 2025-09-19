@@ -1,0 +1,1 @@
+# Calculador Geométrica. Usar funciones para calcular Área triángulo, rectángulo y círculo. Además del volumen de un prisma y una esfera. El programa principal debe tener un menú para elegirque calculo.
